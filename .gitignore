@@ -1,0 +1,45 @@
+# Build outputs
+**/bin/
+**/lib/
+_build_/
+
+# Visual Studio files
+.vs/
+*.sln
+**/*.vcxproj
+**/*.vcxproj.*
+**/*.vcxproj.user
+**/enc_temp_folder/
+**/.aps
+
+# Premake executables
+premake5.exe
+premake5
+premake5.apple
+
+# Object files and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+
+# Debug files
+*.pdb
+*.idb
+*.ilk
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+*.swp
+*.swo
